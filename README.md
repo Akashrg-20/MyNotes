@@ -15,21 +15,21 @@ This app allows users to create, view, update, search and delete, notes efficien
 
 🛠 Tech Stack
 <ul>
-    <li>Frontend</li>
+    <li style="list-style: none; font-weight: bold;">Fronted</li>
     <li>HTML</li>
     <li>CSS</li>
     <li>JavaScript</li>
     <li>Thymeleaf</li>
     <br>
 
-    <li>Backend</li>
+    <li style="list-style: none; font-weight: bold;">Backend</li>
     <li>Spring Boot</li>
     <li>Hibernate (JPA)</li>
-
     <li>Database</li>
     <li>MySQL</li>
 
 </ul>
+
 
 Configure MySQL database in application.properties
 
