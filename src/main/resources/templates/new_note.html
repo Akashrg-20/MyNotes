@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="https://www.thymeleaf.com">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" th:href="@{/css/style.css}">
+  <link rel=" stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+
+
+</head>
+
+<body>
+<header>
+  <div class="name">My notes</div>
+  <div class="header_right">
+    <div class="form">
+      <form th:action="@{/search}" method="get">
+        <input name="title" type="text" placeholder="Search by title.." onclick="submit"/>
+      </form>
+    </div>
+
+    <div class="profile">
+      <i class="fa-solid fa-circle-user" id="profileIcon"></i>
+    </div>
+  </div>
+
+  <div class="profile-card" id="profileCard">
+    <div class="profile-header">
+      <i class="fa-solid fa-circle-user"></i>
+      <div>
+        <h4>Akash RG</h4>
+        <p>akash@gmail.com</p>
+      </div>
+    </div>
+    <br>
+    <hr>
+    <a href="#">Settings</a>
+    <a href="#" style="color:red">Logout</a>
+  </div>
+
+</header>
+
+<section class="home_window">
+  <div class="nav_list">
+    <ul>
+      <li><a th:href="@{/home}">Home</a></li>
+      <hr>
+      <li><a th:href="@{/new-note}">New Note</a></li>
+      <hr>
+      <li><a th:href="@{/view-notes}">View Notes</a></li>
+
+    </ul>
+  </div>
+
+  <div class="new_note_sec">
+    <div class="new_note">
+
+      <div class="container">
+        <h3 th:text="${title}">New Note</h3>
+        <form th:action="@{/save-note}" th:object="${note}" method="POST">
+          <input type="hidden" th:field="*{id}">
+          <div class="action-btns">
+
+              <button type="submit">
+                <i class="fa-solid fa-floppy-disk" style="color:white"></i>
+              </button>
+
+
+              <button type="button" th:if="${note.id != null or id != null}">
+                <a th:href="@{/delete/{id}(id=${note.id})}">
+                  <i class="fa-solid fa-trash" style="color:white"></i>
+                </a>
+              </button>
+
+          </div>
+
+          <textarea id="input_title" maxlength="100" placeholder="Title" required rows="2" th:field="*{title}"></textarea>
+
+          <textarea  id="input_content" placeholder="Write here..." rows="15" th:field="*{content}" required></textarea>
+        </form>
+
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<script th:src="@{/js/script.js}"></script>
+</body>
+
+</html>
