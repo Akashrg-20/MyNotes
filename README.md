@@ -1,3 +1,17 @@
+## Screenshots
+
+### Home Page
+![Home Page](screenshots/home.png)
+
+### Add Note
+![New-note Page](screenshots/new-gnote.png)
+
+### Search Page
+![Search Note Page](screenshots/search-note.png)
+
+### View-notes Page
+![Home Page](screenshots/view-notes.png)
+
 📝 Notes Web Application
 A simple Full Stack Notes Web Application built to practice frontend–backend integration using Java and Spring Boot.
 This app allows users to create, view, update, search and delete, notes efficiently.
