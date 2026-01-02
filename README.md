@@ -4,7 +4,7 @@
 ![Home Page](screenshots/home.png)
 
 ### Add Note
-![New-note Page](screenshots/new-gnote.png)
+![New Note Page](screenshots/new-gnote.png)
 
 ### Search Page
 ![Search Note Page](screenshots/search-note.png)
